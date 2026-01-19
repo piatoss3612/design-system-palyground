@@ -4,6 +4,8 @@ import 'package:design_system_playground/design_system_playground.dart';
 import 'design_system/foundation/color/showcase/color_showcase.dart';
 import 'design_system/foundation/typography/showcase/typography_showcase.dart';
 import 'design_system/components/button/showcase/button_showcase.dart';
+import 'design_system/components/guide_box/showcase/guide_box_showcase.dart';
+import 'design_system/components/checkbox/showcase/checkbox_showcase.dart';
 
 void main() {
   runApp(const DspWidgetbook());
@@ -43,6 +45,20 @@ class DspWidgetbook extends StatelessWidget {
               useCase: WidgetbookUseCase(
                 name: 'Button Showcase',
                 builder: (context) => const ButtonShowcase(),
+              ),
+            ),
+            WidgetbookLeafComponent(
+              name: 'Guide Box',
+              useCase: WidgetbookUseCase(
+                name: 'Guide Box Showcase',
+                builder: (context) => const GuideBoxShowcase(),
+              ),
+            ),
+            WidgetbookLeafComponent(
+              name: 'Checkbox',
+              useCase: WidgetbookUseCase(
+                name: 'Checkbox Showcase',
+                builder: (context) => const CheckboxShowcase(),
               ),
             ),
           ],

@@ -29,6 +29,10 @@ class DspTokens {
   static const colorSuccess = Color(0xFF12B76A);
   static const colorWarning = Color(0xFFF79009);
   static const colorError = Color(0xFFF04438);
+  static const colorYellow400 = Color(0xFFF0B622);
+  static const colorYellow800 = Color(0xFF2F2611);
+  static const colorBlue400 = Color(0xFF14AFEB);
+  static const colorCheckboxUnchecked = Color(0xFF424247);
 
   // Semantic
   static const semanticBackgroundPrimary = Color(0xFFFFFFFF);

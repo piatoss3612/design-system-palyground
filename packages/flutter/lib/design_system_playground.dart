@@ -13,3 +13,5 @@ export 'src/components/dsp_button.dart';
 export 'src/components/dsp_card.dart';
 export 'src/components/dsp_text.dart';
 export 'src/components/dsp_box.dart';
+export 'src/components/dsp_guide_box.dart';
+export 'src/components/dsp_checkbox.dart';
