@@ -1,0 +1,4 @@
+enum ButtonSize {
+  sm,
+  md,
+}

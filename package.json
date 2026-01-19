@@ -1,0 +1,19 @@
+{
+  "name": "design-system-playground",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Design System Playground - Flutter Widgetbook Development",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "widgetbook": "cd apps/widgetbook && flutter run -d chrome",
+    "flutter:format": "cd packages/flutter && dart format .",
+    "flutter:lint": "cd packages/flutter && dart format --set-exit-if-changed . && flutter analyze --no-fatal-infos"
+  },
+  "packageManager": "yarn@4.0.2",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
